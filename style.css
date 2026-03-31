@@ -1,0 +1,134 @@
+body {
+	background-color: #E9E9E9;
+	color: #313E50;
+	font-family: "DM Serif Display", serif;
+ 	font-weight: 400;
+  	font-style: normal;
+}
+
+.card-white {
+	background-color: white;
+	padding: 40px;
+	margin: 20px 0px;
+	box-shadow: 0px, 10px, 30px rgba(0, 0, 0, 0.1);
+	border-radius: 20px;
+	text-align: center;
+}
+
+
+.container {
+	margin: 40px auto;
+	width: 700px;
+}
+
+@media (max-width: 960px) {
+
+	.container {
+		width: 700px;
+
+	}
+}
+
+@media (max-width: 720px) {
+
+	.container {
+		width: 500px;
+
+	}
+}
+
+@media (max-width: 540px) {
+
+	.container {
+		width: 300px;s
+
+	}
+}
+
+
+h2, h3 {
+	color: #FCA311;
+	font-family: "Sora", sans-serif;
+  	font-optical-sizing: auto;
+  	font-weight: 800px;
+  	font-style: normal;
+}
+
+
+
+h1 {
+	font-weight: 100;
+	font-size: 32px;
+	font-weight: 800;
+	text-transform: uppercase;
+	color: #313E50;
+	font-family: "Sora", sans-serif;
+  	font-optical-sizing: auto;
+  	font-weight: 800px;
+  	font-style: normal;
+}
+
+h2 {
+	font-size: 24px;
+}
+
+a {
+	text-decoration: none;
+	color: #FCA311;
+}
+
+a:hover {
+	color: rgb(30, 30, 30);
+
+}
+
+.img-circle {
+	border-radius: 50px;
+}
+
+.btn-blue {
+	background-color: #313E50;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 50px;
+}
+
+.btn-blue:hover {
+	background-color: rgb(230, 230, 230);
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 50px;
+	color: rgb(230, 230, 230);
+}
+
+.list-inline i:hover {
+	color: #313E50;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
